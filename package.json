@@ -13,6 +13,7 @@
     "next": "latest",
     "nextra": "^0.4.4",
     "nextra-theme-blog": "^0.1.5",
+    "postcss": "^8.5.25",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "rss": "^1.2.2"
@@ -23,5 +24,8 @@
     "tabWidth": 2,
     "trailingComma": "none",
     "semi": false
+  },
+  "devDependencies": {
+    "postcss-scss": "^4.0.9"
   }
 }

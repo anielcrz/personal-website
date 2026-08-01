@@ -21,6 +21,8 @@ async function generate() {
       )
       const frontmatter = matter(content)
 
+      if (!frontmatter.data.tag) return
+
       feed.item({
         title: frontmatter.data.title,
         url: '/posts/' + name.replace(/\.mdx?/, ''),
