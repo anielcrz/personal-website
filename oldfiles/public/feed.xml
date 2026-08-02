@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title><![CDATA[Your Name]]></title>
+        <description><![CDATA[Your Name]]></description>
+        <link>https://yoursite.com</link>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 01 Aug 2026 18:43:40 GMT</lastBuildDate>
+        <atom:link href="https://yoursite.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Primeiro post]]></title>
+            <description><![CDATA[Primeiro post de fato]]></description>
+            <link>/posts/first-post</link>
+            <guid isPermaLink="true">/posts/first-post</guid>
+            <category><![CDATA[geral]]></category>
+            <dc:creator><![CDATA[You]]></dc:creator>
+            <pubDate>Tue, 16 May 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Guia Markdown para Posts]]></title>
+            <description><![CDATA[Como escrever e editar posts usando Markdown]]></description>
+            <link>/posts/markdown-guide</link>
+            <guid isPermaLink="true">/posts/markdown-guide</guid>
+            <category><![CDATA[tutorial]]></category>
+            <dc:creator><![CDATA[Aniel Cruz]]></dc:creator>
+            <pubDate>Mon, 15 Jan 2024 00:00:00 GMT</pubDate>
+        </item>
+    </channel>
+</rss>

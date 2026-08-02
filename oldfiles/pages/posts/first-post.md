@@ -12,3 +12,34 @@ Não sei ainda qual linha escrever. Parece que eu iniciei e reiniciei várias ve
 
 Agora reconheço que há pessoas que se inspiram em mim e creio por mais que eu não tenha a segurança e autoestima que penso ser necessárias, talvez eu precise dar um passo a mais. Pode ser que "Os vôos de galinha" que dei e os "grandes balões azuis" que construí me tenham preparado de alguma forma. Então que assim seja.
 
+---
+
+## 💡 Como editar este post
+
+Este post foi escrito em **Markdown**. Para editar:
+
+1. Abra o arquivo `first-post.md` em seu editor de código favorito
+2. Modifique o conteúdo abaixo do frontmatter (as linhas entre `---`)
+3. Salve o arquivo e recarregue a página
+
+### Exemplo de formatação Markdown
+
+```markdown
+# Título
+## Subtítulo
+
+**Texto em negrito** e *texto em itálico*
+
+- Lista item 1
+- Lista item 2
+
+[Link](https://exemplo.com)
+
+`código inline` ou blocos de código:
+
+```javascript
+const hello = 'world';
+console.log(hello);
+```
+```
+
